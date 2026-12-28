@@ -3,199 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MUNAF - Trading Academy</title>
+
+<title>MUNAF | Trading Academy</title>
 
 <style>
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
 }
 
 body{
-background:#080d18;
-color:white;
+    background:#080808;
+    color:#fff;
+}
+
+:root{
+    --gold:#d4af37;
+    --lightgold:#f5d879;
 }
 
 header{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:22px 8%;
-background:#101827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 8%;
+    background:#111;
+    border-bottom:1px solid #3b3015;
 }
 
 .logo{
-font-size:26px;
-font-weight:bold;
-color:#00e6a0;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin-left:20px;
-}
-
-.hero{
-text-align:center;
-padding:100px 20px;
-background:linear-gradient(135deg,#101827,#063d36);
-}
-
-.hero h1{
-font-size:48px;
-margin-bottom:20px;
-}
-
-.hero h1 span{
-color:#00e6a0;
-}
-
-.hero p{
-font-size:18px;
-color:#ccc;
-line-height:1.7;
-}
-
-.btn{
-display:inline-block;
-margin-top:30px;
-padding:15px 35px;
-background:#00e6a0;
-color:#07121b;
-text-decoration:none;
-font-weight:bold;
-border-radius:8px;
-}
-
-section{
-padding:65px 8%;
-text-align:center;
-}
-
-section h2{
-font-size:32px;
-margin-bottom:30px;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-}
-
-.card{
-background:#141f30;
-padding:30px;
-border-radius:12px;
-border:1px solid #26364c;
-}
-
-.card h3{
-color:#00e6a0;
-margin-bottom:15px;
-}
-
-.card p{
-color:#bbb;
-line-height:1.6;
-}
-
-.about{
-background:#101827;
-}
-
-footer{
-background:#050912;
-text-align:center;
-padding:30px;
-color:#aaa;
-}
-
-footer span{
-color:#00e6a0;
-}
-</style>
-</head>
-
-<body>
-
-<header>
-<div class="logo">MUNAF</div>
-
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#courses">Learning</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
-
-<div class="hero" id="home">
-<h1>TRADE WITH <span>MUNAF</span></h1>
-
-<p>
-Learn Trading. Understand Markets.<br>
-Build Your Financial Knowledge.
-</p>
-
-<a href="#courses" class="btn">START LEARNING</a>
-</div>
-
-<section id="about" class="about">
-<h2>ABOUT MUNAF</h2>
-
-<p>
-Welcome to Munaf Trading Academy.
-Our mission is to help people understand
-stock markets, trading concepts and risk management.
-</p>
-</section>
-
-<section id="courses">
-<h2>WHAT YOU WILL LEARN</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>STOCK MARKET</h3>
-<p>Learn stock market basics and market terminology.</p>
-</div>
-
-<div class="card">
-<h3>TECHNICAL ANALYSIS</h3>
-<p>Understand charts, indicators and price movements.</p>
-</div>
-
-<div class="card">
-<h3>CRYPTOCURRENCY</h3>
-<p>Learn blockchain and cryptocurrency fundamentals.</p>
-</div>
-
-<div class="card">
-<h3>RISK MANAGEMENT</h3>
-<p>Understand trading risks and capital protection.</p>
-</div>
-
-</div>
-</section>
-
-<section id="contact" class="about">
-<h2>CONNECT WITH MUNAF</h2>
-
-<p>
-Join us to learn more about financial markets.
-</p>
-
-<a href="https://t.me/" class="btn">JOIN TELEGRAM</a>
-</section>
-
-<footer>
-<p>© 2026 <span>MUNAF</span> | All Rights Reserved</p>
-<p>Educational purposes only. Trading involves risk.</p>
-</footer>
-
-</body>
-</html>
+    font-size:30px;
+    font-weight:bold;
+    color:var(--gold);
+    letter-spacing:4
