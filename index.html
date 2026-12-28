@@ -3,161 +3,199 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>TRADE WITH SUDARSHAN</title>
+<title>MUNAF - Trading Academy</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #080f20;
-    color: white;
-    text-align: center;
+body{
+background:#080d18;
+color:white;
 }
 
-.container {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 25px;
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 8%;
+background:#101827;
 }
 
-.card {
-    width: 100%;
-    max-width: 480px;
-    background: #111d35;
-    padding: 40px 25px;
-    border-radius: 20px;
-    border: 1px solid #c49a42;
-    box-shadow: 0 0 30px rgba(196,154,66,0.15);
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#00e6a0;
 }
 
-.logo {
-    font-size: 38px;
-    color: #d6ad55;
-    margin-bottom: 15px;
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
 }
 
-.tagline {
-    color: #d6ad55;
-    font-size: 12px;
-    letter-spacing: 3px;
-    margin-bottom: 35px;
+.hero{
+text-align:center;
+padding:100px 20px;
+background:linear-gradient(135deg,#101827,#063d36);
 }
 
-h1 {
-    color: #e4bd69;
-    font-size: 29px;
-    margin-bottom: 15px;
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
 }
 
-.subtitle {
-    color: #cbd5e1;
-    line-height: 1.7;
-    margin-bottom: 30px;
+.hero h1 span{
+color:#00e6a0;
 }
 
-.features {
-    text-align: left;
-    margin: 25px 0;
+.hero p{
+font-size:18px;
+color:#ccc;
+line-height:1.7;
 }
 
-.features p {
-    padding: 13px 5px;
-    border-bottom: 1px solid #263653;
-    color: #f1f5f9;
-    font-size: 15px;
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#00e6a0;
+color:#07121b;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
 }
 
-.features span {
-    color: #d6ad55;
-    margin-right: 10px;
+section{
+padding:65px 8%;
+text-align:center;
 }
 
-.button {
-    display: block;
-    background: #d6ad55;
-    color: #101827;
-    text-decoration: none;
-    padding: 16px;
-    border-radius: 9px;
-    font-weight: bold;
-    margin-top: 30px;
+section h2{
+font-size:32px;
+margin-bottom:30px;
 }
 
-.button:hover {
-    background: #f0ca77;
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
 }
 
-.disclaimer {
-    color: #94a3b8;
-    font-size: 11px;
-    line-height: 1.7;
-    margin-top: 30px;
+.card{
+background:#141f30;
+padding:30px;
+border-radius:12px;
+border:1px solid #26364c;
 }
 
-footer {
-    margin-top: 20px;
-    color: #d6ad55;
-    font-size: 12px;
+.card h3{
+color:#00e6a0;
+margin-bottom:15px;
+}
+
+.card p{
+color:#bbb;
+line-height:1.6;
+}
+
+.about{
+background:#101827;
+}
+
+footer{
+background:#050912;
+text-align:center;
+padding:30px;
+color:#aaa;
+}
+
+footer span{
+color:#00e6a0;
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
+<div class="logo">MUNAF</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Learning</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>TRADE WITH <span>MUNAF</span></h1>
+
+<p>
+Learn Trading. Understand Markets.<br>
+Build Your Financial Knowledge.
+</p>
+
+<a href="#courses" class="btn">START LEARNING</a>
+</div>
+
+<section id="about" class="about">
+<h2>ABOUT MUNAF</h2>
+
+<p>
+Welcome to Munaf Trading Academy.
+Our mission is to help people understand
+stock markets, trading concepts and risk management.
+</p>
+</section>
+
+<section id="courses">
+<h2>WHAT YOU WILL LEARN</h2>
+
+<div class="cards">
 
 <div class="card">
-
-<div class="logo">SM</div>
-
-<div class="tagline">
-KNOWLEDGE • DISCIPLINE • COMMUNITY
+<h3>STOCK MARKET</h3>
+<p>Learn stock market basics and market terminology.</p>
 </div>
 
-<h1>TRADE WITH SUDARSHAN</h1>
-
-<p class="subtitle">
-Learn the market with knowledge,
-patience and understanding.
-</p>
-
-<div class="features">
-
-<p><span>✦</span> Stock Market Education & Awareness</p>
-
-<p><span>✦</span> Daily Market Insights</p>
-
-<p><span>✦</span> Risk Management & Market Knowledge</p>
-
+<div class="card">
+<h3>TECHNICAL ANALYSIS</h3>
+<p>Understand charts, indicators and price movements.</p>
 </div>
 
-<a class="button"
-href="https://t.me/+nscmElKdXwZhNDA1"
-target="_blank">
-JOIN TELEGRAM CHANNEL
-</a>
+<div class="card">
+<h3>CRYPTOCURRENCY</h3>
+<p>Learn blockchain and cryptocurrency fundamentals.</p>
+</div>
 
-<p class="disclaimer">
-Educational purposes only. Not investment advice.
-Financial markets involve risk.
-No guaranteed returns.
-No claim of Shariah compliance is made.
+<div class="card">
+<h3>RISK MANAGEMENT</h3>
+<p>Understand trading risks and capital protection.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="about">
+<h2>CONNECT WITH MUNAF</h2>
+
+<p>
+Join us to learn more about financial markets.
 </p>
+
+<a href="https://t.me/" class="btn">JOIN TELEGRAM</a>
+</section>
 
 <footer>
-© 2026 TRADE WITH SUDARSHAN
+<p>© 2026 <span>MUNAF</span> | All Rights Reserved</p>
+<p>Educational purposes only. Trading involves risk.</p>
 </footer>
-
-</div>
-</div>
 
 </body>
 </html>
